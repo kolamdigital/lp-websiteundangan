@@ -2,7 +2,7 @@
 
 [![Release](https://img.shields.io/badge/Release-v1.0.0-orange.svg?style=flat-square)](https://github.com/kolamdigital/lp-websiteundangan)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-success.svg?style=flat-square)](https://kolamdigital.github.io/lp-websiteundangan/)
-[![License](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/badge/License-Vendor_End--User_Only-red.svg?style=flat-square)](LICENSE)
 [![Design](https://img.shields.io/badge/Design-Bento_2.0_Tiered-purple.svg?style=flat-square)](#)
 
 > **Template Landing Page Eksklusif (HTML5, Vanilla CSS & Modern JS)** yang dirancang dengan estetika *High-End Boutique Agency* untuk mempromosikan layanan jasa pembuatan website undangan pernikahan digital secara profesional, modern, dan berkonversi tinggi.
@@ -11,7 +11,7 @@
 
 ## 🎁 Bonus Spesial untuk Vendor & Member Website Undangan
 
-File template HTML Landing Page ini **diberikan sebagai BONUS SPESIAL** bagi para vendor, agensi kreatif, freelancer, dan member penyedia jasa website undangan pernikahan yang ingin memperbarui portofolio dan meningkatkan kredibilitas layanan mereka di mata calon klien / mempelai pengantin.
+File template HTML Landing Page ini **diberikan sebagai BONUS GRATIS & EKSKLUSIF** bagi para vendor, agensi kreatif, freelancer, dan member penyedia jasa website undangan pernikahan yang ingin memperbarui portofolio dan meningkatkan konversi penjualan jasa mereka kepada calon mempelai pengantin.
 
 ### 🚀 Dapatkan Plugin Addon & Ratusan Template Undangan Digital Resmi:
 Untuk memiliki widget addon Elementor khusus undangan pernikahan (buku tamu real-time, custom nama tamu, countdown, RSVP, amplop digital) serta ratusan template tema undangan siap pakai, silakan kunjungi website resmi WeddingPress:
@@ -26,6 +26,22 @@ Untuk memiliki widget addon Elementor khusus undangan pernikahan (buku tamu real
 Kunjungi dan rasakan langsung pengalaman interaktif Landing Page ini melalui tautan resmi GitHub Pages berikut:
 
 👉 **[https://kolamdigital.github.io/lp-websiteundangan/](https://kolamdigital.github.io/lp-websiteundangan/)**
+
+---
+
+## ⚖️ Syarat & Ketentuan Lisensi Penggunaan
+
+Untuk menjaga keberlangsungan ekosistem dan melindungi hak cipta pembuat, template ini dilindungi di bawah **Kolam Digital Community End-User License**:
+
+### ✅ YANG BOLEH DILAKUKAN (Permitted):
+* **Pemanfaatan Jasa Layanan:** Bebas digunakan langsung oleh para vendor, freelancer, dan agensi sebagai halaman penawaran (*landing page*) jasa pembuatan website undangan untuk melayani klien/mempelai pengantin.
+* **Kustomisasi Penuh:** Boleh memodifikasi nomor kontak WhatsApp, nama brand/studio, logo, teks penawaran, palet warna, dan paket harga sesuai identitas bisnis Anda.
+
+### 🚫 YANG DILARANG KERAS (Strictly Prohibited):
+* ❌ **DILARANG DIJUAL ULANG:** Dilarang keras memperjualbelikan file template ini (baik dalam bentuk source code asli maupun setelah dimodifikasi) sebagai produk digital, template berbayar, atau dalam bentuk apapun.
+* ❌ **DILARANG DIJADIKAN BONUS BUNDLE BERBAYAR:** Pihak ketiga dilarang memanfaatkan template ini sebagai iming-iming bonus penjualan produk digital lain tanpa izin tertulis dari pemegang hak cipta.
+* ❌ **DISTRIBUSI EKSKLUSIF (NO RE-UPLOAD):** Distribusi resmi seluruh file template ini **HANYA diperbolehkan melalui link repositori resmi GitHub ini**:
+  `https://github.com/kolamdigital/lp-websiteundangan`. Dilarang mengunggah ulang (*re-upload*) master file ke marketplace, cloud drive publik, atau platform download lain untuk tujuan redistribusi massal.
 
 ---
 
@@ -59,13 +75,13 @@ lp-websiteundangan/
 │       └── app.js          # Tab catalog filter, simulator modal switcher & scroll observer
 ├── index.html              # Halaman utama landing page semantic & SEO-friendly
 ├── .gitignore              # Konfigurasi ignore file git
-├── LICENSE                 # Lisensi MIT
-└── README.md               # Dokumentasi proyek
+├── LICENSE                 # Lisensi Penggunaan Khusus Vendor (Non-Resale)
+└── README.md               # Dokumentasi proyek & ketentuan lisensi
 ```
 
 ---
 
-## 🛠️ Panduan Kustomisasi
+## 🛠️ Panduan Kustomisasi untuk Vendor
 
 ### 1. Mengubah Kontak WhatsApp
 Buka file `index.html` dan cari nomor WhatsApp placeholder `6281234567890`. Ganti dengan nomor WhatsApp bisnis Anda:
@@ -101,12 +117,6 @@ Sesuaikan informasi studio pada tag `<footer>` di baris akhir `index.html`.
 
 ---
 
-## 📄 Lisensi
-
-Proyek ini dilisensikan di bawah lisensi **MIT License** — silakan gunakan, kembangkan, dan sesuaikan untuk keperluan bisnis jasa undangan pernikahan Anda.
-
----
-
 <div align="center">
-  <sub>Dibangun dengan ❤️ untuk Komunitas Vendor Website Undangan Digital & Member WeddingPress Indonesia.</sub>
+  <sub>Hak Cipta © 2026 <strong>Kolam Digital & WeddingPress Indonesia</strong>. Seluruh Hak Cipta Dilindungi Undang-Undang.</sub>
 </div>
