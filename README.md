@@ -1,11 +1,20 @@
 # 💍 Landing Page Jasa Pembuatan Website Undangan Digital (Boutique Edition)
 
-[![Release](https://img.shields.io/badge/Release-v1.0.0-orange.svg?style=flat-square)](https://github.com/kolamdigital/lp-websiteundangan)
+[![Release](https://img.shields.io/badge/Release-v1.0.0-orange.svg?style=flat-square)](https://github.com/kolamdigital/lp-websiteundangan/releases/tag/v1.0.0)
+[![Download ZIP](https://img.shields.io/badge/Download-ZIP_(v1.0.0)-blue.svg?style=flat-square)](https://github.com/kolamdigital/lp-websiteundangan/releases/download/v1.0.0/lp-websiteundangan-v1.0.0.zip)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-success.svg?style=flat-square)](https://kolamdigital.github.io/lp-websiteundangan/)
 [![License](https://img.shields.io/badge/License-Vendor_End--User_Only-red.svg?style=flat-square)](LICENSE)
 [![Design](https://img.shields.io/badge/Design-Bento_2.0_Tiered-purple.svg?style=flat-square)](#)
 
 > **Template Landing Page Eksklusif (HTML5, Vanilla CSS & Modern JS)** yang dirancang dengan estetika *High-End Boutique Agency* untuk mempromosikan layanan jasa pembuatan website undangan pernikahan digital secara profesional, modern, dan berkonversi tinggi.
+
+---
+
+## 📥 Unduh File Template (Siap Pakai)
+
+Anda dapat mengunduh paket file `.zip` siap pakai secara langsung melalui tautan rilis resmi di bawah ini:
+
+👉 **[📦 Download lp-websiteundangan-v1.0.0.zip](https://github.com/kolamdigital/lp-websiteundangan/releases/download/v1.0.0/lp-websiteundangan-v1.0.0.zip)**
 
 ---
 
